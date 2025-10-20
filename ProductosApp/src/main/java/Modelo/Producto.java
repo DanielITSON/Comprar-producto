@@ -1,0 +1,29 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package Modelo;
+
+/**
+ *
+ * @author danie
+ */
+public class Producto {
+    private String nombre;
+    private double costo;
+    
+    public Producto(String nombre, double costo) {
+        this.nombre = nombre;
+        this.costo = costo;
+    }
+    
+    
+    public String getNombre() { return nombre; }
+    public double getCosto() { return costo; }
+    
+    @Override
+    public String toString() {
+        return String.format("%-15s $%.2f", nombre, costo);
+    }
+}
+
